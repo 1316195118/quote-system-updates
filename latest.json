@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.21",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.21/QuoteSystem_2026.12.06.21.zip",
-  "sha256": "1fb93edec5a212ea27c87a3a5922d4e1cc596554f4c02b866f29a8d65960097a",
-  "notes": "更新到 2026.12.06.21：检查更新不弹窗改为状态区说明+立即更新按钮、阶梯档位成本上下限带元单位、报价单底栏说明加回。"
+  "version": "2026.12.06.22",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.22/QuoteSystem_2026.12.06.22.zip",
+  "sha256": "20188bda8d42d09a64a4200ace8eba0a7ca832b823bf66aa89104eabf8e6d08c",
+  "notes": "更新到 2026.12.06.22：更新缓存自动清理（保留最近2个回滚点+最新包）、检查更新状态区说明、档位成本单位；已清理约500MB旧缓存。"
 }
