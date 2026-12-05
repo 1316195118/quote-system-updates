@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.12",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.12/QuoteSystem_2026.12.06.12.zip",
-  "sha256": "2800cf3b959fa9facaaed52b249cd6c0943823cc64a0c20e69ccfda11d6ffc04",
-  "notes": "更新到 2026.12.06.12：统一按钮高度（对话框按钮 58→40）、报表与库存筛选行对齐、LOGO 按钮不再重叠且不显示路径、联想候选只显示主要参数并修重影、更新包携带规则且不覆盖自学习规则。"
+  "version": "2026.12.06.13",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.13/QuoteSystem_2026.12.06.13.zip",
+  "sha256": "c173816dcc613e94dbf0b29c6e70549668607203cbfef297e67e2fa6c24a003d",
+  "notes": "更新到 2026.12.06.13：修复一键复制空白、联想弹窗留白与悬浮提示、凑整单位、按钮文字裁切；高频提示改为轻提示；发布前强制 UI 自检。"
 }
