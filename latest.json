@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.16",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.16/QuoteSystem_2026.12.06.16.zip",
-  "sha256": "c21a204bf206684ed0910f3e12e92f7b255a941678df761fc9d2d04a4114ce91",
-  "notes": "更新到 2026.12.06.16：顶部按钮收窄并分两行、库存不足与校验提示改轻提示、报价表像素滚动、设置页对齐与精简；发布前强制 UI 自检。"
+  "version": "2026.12.06.17",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.17/QuoteSystem_2026.12.06.17.zip",
+  "sha256": "10da51898f51a1fa6f34f6b3817557562f453972928d8767cbb950322411924d",
+  "notes": "更新到 2026.12.06.17：修复轻提示参数报错（保存失败弹英文）、更新完成自动重启不再多两次提示；全量功能/压力/断电/数据安全/视觉审计通过。"
 }
