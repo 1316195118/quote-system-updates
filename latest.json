@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.17",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.17/QuoteSystem_2026.12.06.17.zip",
-  "sha256": "10da51898f51a1fa6f34f6b3817557562f453972928d8767cbb950322411924d",
-  "notes": "更新到 2026.12.06.17：修复轻提示参数报错（保存失败弹英文）、更新完成自动重启不再多两次提示；全量功能/压力/断电/数据安全/视觉审计通过。"
+  "version": "2026.12.06.18",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.18/QuoteSystem_2026.12.06.18.zip",
+  "sha256": "628fd2d6ff2ed71f59fddf7f1c452245f29a42186cb6aea8aed0f853742d3181",
+  "notes": "更新到 2026.12.06.18：更新合并为四步进度窗、检查与立即更新分离、导入支持后台运行、备份页重排；提示精简。"
 }
