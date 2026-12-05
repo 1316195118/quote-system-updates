@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.13",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.13/QuoteSystem_2026.12.06.13.zip",
-  "sha256": "c173816dcc613e94dbf0b29c6e70549668607203cbfef297e67e2fa6c24a003d",
-  "notes": "更新到 2026.12.06.13：修复一键复制空白、联想弹窗留白与悬浮提示、凑整单位、按钮文字裁切；高频提示改为轻提示；发布前强制 UI 自检。"
+  "version": "2026.12.06.14",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.14/QuoteSystem_2026.12.06.14.zip",
+  "sha256": "34cc6d6965dedc62535972ead5c48344e995a7dd718b5f83b178f4700b9f83b4",
+  "notes": "更新到 2026.12.06.14：修复商品名漏品牌（确认品牌自动补名并回填历史）、一键复制空白、联想弹窗留白与悬浮提示、凑整单位、按钮裁字；高频提示改轻提示；发布前强制 UI 自检。"
 }
