@@ -1,6 +1,6 @@
 {
   "version": "2026.12.06.10",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.10/电脑报价系统_2026.12.06.10_更新包.zip",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.10/QuoteSystem_2026.12.06.10.zip",
   "sha256": "4e2611f8a314c837b07b3f9cea11b83b2b9d66df70d6f1d270b2f6f83593672d",
   "notes": "更新到 2026.12.06.10：更新代理、辅助更新、版本回退修复、错误提示更正、打印预览放大、AI 规则补充。"
 }
