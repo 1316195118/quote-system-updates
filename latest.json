@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.18",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.18/QuoteSystem_2026.12.06.18.zip",
-  "sha256": "628fd2d6ff2ed71f59fddf7f1c452245f29a42186cb6aea8aed0f853742d3181",
-  "notes": "更新到 2026.12.06.18：更新合并为四步进度窗、检查与立即更新分离、导入支持后台运行、备份页重排；提示精简。"
+  "version": "2026.12.06.20",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.20/QuoteSystem_2026.12.06.20.zip",
+  "sha256": "ff4e1c0db3ee4e86d09abc5947a53454f4186c3ee033ac49843576bbbe5afbb3",
+  "notes": "更新到 2026.12.06.20：修复阶梯凑整不生效（档位同步到已有规则）、凑整为0输入自动替换、报价单底栏压缩。"
 }
