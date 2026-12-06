@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.29",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.29/QuoteSystem_2026.12.06.29.zip",
-  "sha256": "207f714142e2d21bcade57ae79b1b2682bd3ac524f1401aa20399a993ffad241",
-  "notes": "修复在线更新装不上（清理缓存误删暂存目录）、首页与商品后台商品数不一致、小票预览看不完；本包不含商品库，不会覆盖本机数据。"
+  "version": "2026.12.06.30",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.30/QuoteSystem_2026.12.06.30.zip",
+  "sha256": "d84149126b5e8b85923b884873bcf85436ce118f3fc35a777563cbcd4937c5c4",
+  "notes": "修复更新进度窗点关闭无反馈：现在会明确提示正在写入请勿关闭；下载阶段可直接取消并保留断点。本包不含商品库，不会覆盖本机数据。"
 }
