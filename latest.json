@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.23",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.23/QuoteSystem_2026.12.06.23.zip",
-  "sha256": "068f341fca3e7ec8d9211a1a56380e9e11a13c51bee33ab69d806e2a4f8733b5",
-  "notes": "更新到 2026.12.06.23：按设置页/报价台/通用控件拆分模块、清理约600行死代码；功能与入口保持兼容。"
+  "version": "2026.12.06.26",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.26/QuoteSystem_2026.12.06.26.zip",
+  "sha256": "fa0f364717068edcdfcf8c3d08779402a94f6efc7a9312bf66b7614d05c24c71",
+  "notes": "更新到 2026.12.06.26：打印可选打印机、40×60小票预览切换、标签打印、打印机绑定设置、更新包.qsupd格式、检查更新可后台运行。"
 }
