@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.26",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.26/QuoteSystem_2026.12.06.26.zip",
-  "sha256": "fa0f364717068edcdfcf8c3d08779402a94f6efc7a9312bf66b7614d05c24c71",
-  "notes": "更新到 2026.12.06.26：打印可选打印机、40×60小票预览切换、标签打印、打印机绑定设置、更新包.qsupd格式、检查更新可后台运行。"
+  "version": "2026.12.06.28",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.28/QuoteSystem_2026.12.06.28.zip",
+  "sha256": "d588c52f173003e81d5effc76a1ef52f657cfa91566ca91a872071fd4f97a48a",
+  "notes": "本次更新：商品库补全至4070条（含报价图OCR补录）；品牌/系列规则260+条，支持WIFI7、轴体、面板、屏显、颜色、频率等参数区分；小票改60×40横向配置清单；打印机与导出独立菜单；凑整改为向上取整；搜索支持七彩虹5070等品牌+型号连写；修复清除筛选后搜索框残留。更新包内置完整商品库，首次启动自动备份旧库后覆盖一次。"
 }
