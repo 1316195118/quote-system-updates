@@ -1,6 +1,12 @@
 {
-  "version": "2026.12.06.30",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.30/QuoteSystem_2026.12.06.30.zip",
-  "sha256": "d84149126b5e8b85923b884873bcf85436ce118f3fc35a777563cbcd4937c5c4",
-  "notes": "修复更新进度窗点关闭无反馈：现在会明确提示正在写入请勿关闭；下载阶段可直接取消并保留断点。本包不含商品库，不会覆盖本机数据。"
+  "version": "2026.12.06.31",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.31/QuoteSystem_2026.12.06.31.zip",
+  "sha256": "0497c402972658df9116761860d3c2833e5fd9bcf435402c7136d157813a6f4d",
+  "notes": "2026.12.06.31：内置完整商品库（4043 条，首次启动覆盖旧库并自动备份）；新增增量更新包与数据库独占锁；修复小票长名称显示不全、更新中关闭无反馈；提升启动维护速度。30 版用户优先下载 9.9 MB 增量包。",
+  "delta": {
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.31/QuoteSystem_2026.12.06.31_delta.zip",
+    "sha256": "9a02022af02ef7b6311feb29930cb8388b204f3a93724f5311e2c3ce47dbb2c6",
+    "base_version": "2026.12.06.30",
+    "size": 10382133
+  }
 }
