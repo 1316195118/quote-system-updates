@@ -1,6 +1,6 @@
 {
-  "version": "2026.12.06.22",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.22/QuoteSystem_2026.12.06.22.zip",
-  "sha256": "20188bda8d42d09a64a4200ace8eba0a7ca832b823bf66aa89104eabf8e6d08c",
-  "notes": "更新到 2026.12.06.22：更新缓存自动清理（保留最近2个回滚点+最新包）、检查更新状态区说明、档位成本单位；已清理约500MB旧缓存。"
+  "version": "2026.12.06.23",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.23/QuoteSystem_2026.12.06.23.zip",
+  "sha256": "068f341fca3e7ec8d9211a1a56380e9e11a13c51bee33ab69d806e2a4f8733b5",
+  "notes": "更新到 2026.12.06.23：按设置页/报价台/通用控件拆分模块、清理约600行死代码；功能与入口保持兼容。"
 }
