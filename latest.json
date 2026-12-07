@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.06.34",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.34/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "62c29d5ae4bbd4351d59515033555bed62357722e654f66befd57cbce1876945",
-  "notes": "34 版（修复重发）：更新包不再附带商品库，规则照常内置；在线更新只推送增量包（基线 33 版）。修复在线增量更新安装失败：替换脚本 delta 参数错误、增量包误用全量镜像；小票改竖版/标题靠左；待更新提示不再残留。更早版本请先用独立更新器升到 33 版。",
+  "version": "2026.12.06.35",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.35/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "d89f9fb6aa3683495b094fd11f77385d4abc9ecf8d58768fe820b1ac427cd6ca",
+  "notes": "35 版：AI 规则复核改为每天首次启动自动执行（高置信度直接写入）；小票改为自动折行、不再省略商品名，留白收紧。在线更新只推送增量包，基线 34 版。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.34/QuoteSystem_2026.12.06.34_delta.zip",
-    "sha256": "62c29d5ae4bbd4351d59515033555bed62357722e654f66befd57cbce1876945",
-    "base_version": "2026.12.06.33",
-    "size": 8643747
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.35/QuoteSystem_2026.12.06.35_delta.zip",
+    "sha256": "d89f9fb6aa3683495b094fd11f77385d4abc9ecf8d58768fe820b1ac427cd6ca",
+    "base_version": "2026.12.06.34",
+    "size": 8647742
   },
   "delta_only": true
 }
