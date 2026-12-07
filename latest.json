@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.06.36",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.36/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "a323f7c49e2f83da17cb9f569d66574200b8d785996c1866587b477f9f9f2bee",
-  "notes": "36 版：修复升级后设置丢失（settings 表不再被商品库 seed 覆盖），设置页新增从升级前备份恢复设置；修复设置页 QDoubleSpinBox 已销毁导致的崩溃。只推增量包，基线 35 版。",
+  "version": "2026.12.06.37",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.37/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "0d2012440ce4ec3f3b980cc785f37a3294527028e45a2c844efbe9cd369544ad",
+  "notes": "37 版（数据安全）：升级前自动备份设置与报价存档，升级后自动恢复；settings 表不再被商品库覆盖；设置页可手动恢复升级前数据；还原/备份/恢复统一单条进度条动画并加失败兜底；修复设置页 QDoubleSpinBox 崩溃。只推增量包，基线 36 版。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.36/QuoteSystem_2026.12.06.36_delta.zip",
-    "sha256": "a323f7c49e2f83da17cb9f569d66574200b8d785996c1866587b477f9f9f2bee",
-    "base_version": "2026.12.06.35",
-    "size": 8648597
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.37/QuoteSystem_2026.12.06.37_delta.zip",
+    "sha256": "0d2012440ce4ec3f3b980cc785f37a3294527028e45a2c844efbe9cd369544ad",
+    "base_version": "2026.12.06.36",
+    "size": 8654433
   },
   "delta_only": true
 }
