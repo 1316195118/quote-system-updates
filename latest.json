@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.06.31",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.31/QuoteSystem_2026.12.06.31.zip",
-  "sha256": "0497c402972658df9116761860d3c2833e5fd9bcf435402c7136d157813a6f4d",
-  "notes": "2026.12.06.31：内置完整商品库（4043 条，首次启动覆盖旧库并自动备份）；新增增量更新包与数据库独占锁；修复小票长名称显示不全、更新中关闭无反馈；提升启动维护速度。30 版用户优先下载 9.9 MB 增量包。",
+  "version": "2026.12.06.32",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.32/QuoteSystem_2026.12.06.32.zip",
+  "sha256": "f4b3173ca399a8cbc9d2fc7ae808e24e30b4c638c93c8ae59337192621ee8b94",
+  "notes": "2026.12.06.32：修复商品库导入会清空历史报价存档的问题。现在只更新商品/分类/别名/规则/知识库，报价存档与客户资料原样保留，导入前仍自动备份旧库。含完整商品库(4043条)，首次启动自动合并。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.31/QuoteSystem_2026.12.06.31_delta.zip",
-    "sha256": "9a02022af02ef7b6311feb29930cb8388b204f3a93724f5311e2c3ce47dbb2c6",
-    "base_version": "2026.12.06.30",
-    "size": 10382133
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.32/QuoteSystem_2026.12.06.32_delta.zip",
+    "sha256": "b7554b1c14562aba738fab7e2c2f0198763d6a1af9215c44b8a29f1a20cd4251",
+    "base_version": "2026.12.06.31",
+    "size": 10391823
   }
 }
