@@ -1,12 +1,13 @@
 {
-  "version": "2026.12.06.33",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.33/QuoteSystem_2026.12.06.33.zip",
-  "sha256": "eeacbd75ce65e62095ddedd5107c0c47429572a441bffd46d8bc826359c3e272",
-  "notes": "2026.12.06.33：修复报价工作台顶部合计金额大金额显示不全；修复 60x40 小票方向倒置（Landscape 改 Portrait），标题和配置清单正向打印。含安全合并的商品库(4043条)，历史存档保留。",
+  "version": "2026.12.06.34",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.34/QuoteSystem_2026.12.06.34_delta.zip",
+  "sha256": "2694f36cb0690d6009ffdc2cde8a8393b653e7e36bf81108b8e93d38b9abf24f",
+  "notes": "34 版：更新包不再附带商品库，规则照常内置；在线更新只推送增量包（基线 33 版）。修复小票改竖版/标题靠左、待更新提示残留。更早版本请先用独立更新器升到 33 版。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.33/QuoteSystem_2026.12.06.33_delta.zip",
-    "sha256": "bb8a40a0d5ab2ec0bc33728f8ccf860d665fb57c33eb57c41da1f3648125a4eb",
-    "base_version": "2026.12.06.32",
-    "size": 8641928
-  }
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.34/QuoteSystem_2026.12.06.34_delta.zip",
+    "sha256": "2694f36cb0690d6009ffdc2cde8a8393b653e7e36bf81108b8e93d38b9abf24f",
+    "base_version": "2026.12.06.33",
+    "size": 8642568
+  },
+  "delta_only": true
 }
