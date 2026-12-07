@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.06.37",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.37/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "0d2012440ce4ec3f3b980cc785f37a3294527028e45a2c844efbe9cd369544ad",
-  "notes": "37 版（数据安全）：升级前自动备份设置与报价存档，升级后自动恢复；settings 表不再被商品库覆盖；设置页可手动恢复升级前数据；还原/备份/恢复统一单条进度条动画并加失败兜底；修复设置页 QDoubleSpinBox 崩溃。只推增量包，基线 36 版。",
+  "version": "2026.12.06.38",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.38/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "576c62b18f69c0e9586c8fc05ff2776ef2ae979ad1dd7163b45232d45ec8b2a2",
+  "notes": "修复商品联想候选贴屏幕底被截断；修复 37 版检查更新误报请先升级到 36 版；修复整站还原偶报 WinError 5 拒绝访问。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.37/QuoteSystem_2026.12.06.37_delta.zip",
-    "sha256": "0d2012440ce4ec3f3b980cc785f37a3294527028e45a2c844efbe9cd369544ad",
-    "base_version": "2026.12.06.36",
-    "size": 8654433
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.38/QuoteSystem_2026.12.06.38_delta.zip",
+    "sha256": "576c62b18f69c0e9586c8fc05ff2776ef2ae979ad1dd7163b45232d45ec8b2a2",
+    "base_version": "2026.12.06.37",
+    "size": 8657310
   },
   "delta_only": true
 }
