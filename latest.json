@@ -1,13 +1,13 @@
 {
   "version": "2026.12.06.34",
   "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.34/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "2694f36cb0690d6009ffdc2cde8a8393b653e7e36bf81108b8e93d38b9abf24f",
-  "notes": "34 版：更新包不再附带商品库，规则照常内置；在线更新只推送增量包（基线 33 版）。修复小票改竖版/标题靠左、待更新提示残留。更早版本请先用独立更新器升到 33 版。",
+  "sha256": "62c29d5ae4bbd4351d59515033555bed62357722e654f66befd57cbce1876945",
+  "notes": "34 版（修复重发）：更新包不再附带商品库，规则照常内置；在线更新只推送增量包（基线 33 版）。修复在线增量更新安装失败：替换脚本 delta 参数错误、增量包误用全量镜像；小票改竖版/标题靠左；待更新提示不再残留。更早版本请先用独立更新器升到 33 版。",
   "delta": {
     "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.34/QuoteSystem_2026.12.06.34_delta.zip",
-    "sha256": "2694f36cb0690d6009ffdc2cde8a8393b653e7e36bf81108b8e93d38b9abf24f",
+    "sha256": "62c29d5ae4bbd4351d59515033555bed62357722e654f66befd57cbce1876945",
     "base_version": "2026.12.06.33",
-    "size": 8642568
+    "size": 8643747
   },
   "delta_only": true
 }
