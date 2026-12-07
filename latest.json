@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.06.39",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.39/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "14b53e4b6b959074d90bd52adb530483befb97ae67f0905a8976cc516d9c76c6",
-  "notes": "修复设置页保存崩溃导致型号知识库更新周期、自动更新、联想条数、店铺信息等整页设置不生效；保存后重开仍保留。",
+  "version": "2026.12.06.40",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.40/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "48a1ef25d73b1a9354d763135a5c39fe351393ac980a57666673466777e32171",
+  "notes": "修复小票模式用错打印机；小票纸尺寸默认自动跟随标签机，支持40×60/60×40/60×90；长名称按空格折行；输入框回车不再触发窗口动作。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.39/QuoteSystem_2026.12.06.39_delta.zip",
-    "sha256": "14b53e4b6b959074d90bd52adb530483befb97ae67f0905a8976cc516d9c76c6",
-    "base_version": "2026.12.06.38",
-    "size": 8657198
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.40/QuoteSystem_2026.12.06.40_delta.zip",
+    "sha256": "48a1ef25d73b1a9354d763135a5c39fe351393ac980a57666673466777e32171",
+    "base_version": "2026.12.06.39",
+    "size": 8658402
   },
   "delta_only": true
 }
