@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.06.35",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.35/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "d89f9fb6aa3683495b094fd11f77385d4abc9ecf8d58768fe820b1ac427cd6ca",
-  "notes": "35 版：AI 规则复核改为每天首次启动自动执行（高置信度直接写入）；小票改为自动折行、不再省略商品名，留白收紧。在线更新只推送增量包，基线 34 版。",
+  "version": "2026.12.06.36",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.36/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "a323f7c49e2f83da17cb9f569d66574200b8d785996c1866587b477f9f9f2bee",
+  "notes": "36 版：修复升级后设置丢失（settings 表不再被商品库 seed 覆盖），设置页新增从升级前备份恢复设置；修复设置页 QDoubleSpinBox 已销毁导致的崩溃。只推增量包，基线 35 版。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.35/QuoteSystem_2026.12.06.35_delta.zip",
-    "sha256": "d89f9fb6aa3683495b094fd11f77385d4abc9ecf8d58768fe820b1ac427cd6ca",
-    "base_version": "2026.12.06.34",
-    "size": 8647742
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.36/QuoteSystem_2026.12.06.36_delta.zip",
+    "sha256": "a323f7c49e2f83da17cb9f569d66574200b8d785996c1866587b477f9f9f2bee",
+    "base_version": "2026.12.06.35",
+    "size": 8648597
   },
   "delta_only": true
 }
