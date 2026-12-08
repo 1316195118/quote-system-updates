@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.06.40",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.40/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "48a1ef25d73b1a9354d763135a5c39fe351393ac980a57666673466777e32171",
-  "notes": "修复小票模式用错打印机；小票纸尺寸默认自动跟随标签机，支持40×60/60×40/60×90；长名称按空格折行；输入框回车不再触发窗口动作。",
+  "version": "2026.12.06.41",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.41/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "4607f0fea4c0099aa6d58aef037aafed69925e89521b87b96d3a1eecfead6a93",
+  "notes": "修复部分商品整串搜不到：旧 search_text 只存型号导致品牌名缺失，现强制拼入完整规范名。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.40/QuoteSystem_2026.12.06.40_delta.zip",
-    "sha256": "48a1ef25d73b1a9354d763135a5c39fe351393ac980a57666673466777e32171",
-    "base_version": "2026.12.06.39",
-    "size": 8658402
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.41/QuoteSystem_2026.12.06.41_delta.zip",
+    "sha256": "4607f0fea4c0099aa6d58aef037aafed69925e89521b87b96d3a1eecfead6a93",
+    "base_version": "2026.12.06.40",
+    "size": 8659072
   },
   "delta_only": true
 }
