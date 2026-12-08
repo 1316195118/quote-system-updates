@@ -1,13 +1,12 @@
 {
   "version": "2026.12.06.41",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.41/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "4607f0fea4c0099aa6d58aef037aafed69925e89521b87b96d3a1eecfead6a93",
-  "notes": "修复部分商品整串搜不到：旧 search_text 只存型号导致品牌名缺失，现强制拼入完整规范名。",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.41/QuoteSystem_2026.12.06.41.zip",
+  "sha256": "7df75f7f00f4aebc01896ee256aa3ab816874d2d62492f33f976788918e19514",
+  "notes": "41 版：修复商品搜索与导入相关问题，并补齐在线更新链路。",
   "delta": {
     "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.06.41/QuoteSystem_2026.12.06.41_delta.zip",
     "sha256": "4607f0fea4c0099aa6d58aef037aafed69925e89521b87b96d3a1eecfead6a93",
     "base_version": "2026.12.06.40",
     "size": 8659072
-  },
-  "delta_only": true
+  }
 }
