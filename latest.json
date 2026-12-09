@@ -1,12 +1,13 @@
 {
-  "version": "2026.12.08.1",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.08.1/QuoteSystem_2026.12.08.1.zip",
-  "sha256": "6ca7830a77bc6d12784a347da6900eb68f2641b1608bf12039c0c60d4ee79aa9",
-  "notes": "修复 NIIMBOT K3 小票驱动把 40×60 标签以 60×40 + Landscape 登记时，自动模式又被强制 Portrait 导致的 90° 侧转。预览、设置页测试打印和正式打印现在统一页面布局，并在打印对话框关闭后重新校准。",
+  "version": "2026.12.09.2",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "426d9976084d3db92422b030d8b5b16a99ecab59ecd59d7f3ad732aa32a34daf",
+  "notes": "2026.12.09.2：修复 AI 复核报错、显卡与内存工作表整页导入失败、报价单重名；单价固定人民币符号与删除不跳行；智能导入增加文件数量提示。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.08.1/QuoteSystem_2026.12.08.1_delta.zip",
-    "sha256": "6fec021196e58d0a352d3542246245f4bd660d8c83e82784b6b0828258fb8944",
-    "base_version": "2026.12.08",
-    "size": 40522180
-  }
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/QuoteSystem_2026.12.09.2_delta.zip",
+    "sha256": "426d9976084d3db92422b030d8b5b16a99ecab59ecd59d7f3ad732aa32a34daf",
+    "base_version": "2026.12.08.1",
+    "size": 8641629
+  },
+  "delta_only": true
 }
