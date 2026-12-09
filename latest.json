@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.09.2",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "ffab482095b9853da78e32c582f76908d78a329b3f003c4918d68d5b3b417551",
-  "notes": "2026.12.09.2：修复 AI 复核报错、显卡与内存工作表整页导入失败、报价单重名；单价固定人民币符号与删除不跳行；智能导入增加文件数量提示。本次提供 2026.12.06.41 直升增量通道。",
+  "version": "2026.12.09.3",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "f52bf43dbab8095faba115875f124a9be3432390a09503188f174c2ab9d33a4a",
+  "notes": "2026.12.09.3：修复冻结版 OCR 进程池异常并增加串行兜底；统一金额输入框双击/删除行为；导入后自动后台 AI 复核，增加预计剩余时间；未完成导入或复核时关闭会提示，写库阶段禁止退出。本次提供 2026.12.06.41 直升增量。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/QuoteSystem_2026.12.09.2_delta_2026.12.06.41.zip",
-    "sha256": "ffab482095b9853da78e32c582f76908d78a329b3f003c4918d68d5b3b417551",
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.06.41.zip",
+    "sha256": "f52bf43dbab8095faba115875f124a9be3432390a09503188f174c2ab9d33a4a",
     "base_version": "2026.12.06.41",
-    "size": 40699405
+    "size": 40717272
   },
   "delta_only": true
 }
