@@ -1,13 +1,13 @@
 {
   "version": "2026.12.09.2",
   "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "426d9976084d3db92422b030d8b5b16a99ecab59ecd59d7f3ad732aa32a34daf",
-  "notes": "2026.12.09.2：修复 AI 复核报错、显卡与内存工作表整页导入失败、报价单重名；单价固定人民币符号与删除不跳行；智能导入增加文件数量提示。",
+  "sha256": "ffab482095b9853da78e32c582f76908d78a329b3f003c4918d68d5b3b417551",
+  "notes": "2026.12.09.2：修复 AI 复核报错、显卡与内存工作表整页导入失败、报价单重名；单价固定人民币符号与删除不跳行；智能导入增加文件数量提示。本次提供 2026.12.06.41 直升增量通道。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/QuoteSystem_2026.12.09.2_delta.zip",
-    "sha256": "426d9976084d3db92422b030d8b5b16a99ecab59ecd59d7f3ad732aa32a34daf",
-    "base_version": "2026.12.08.1",
-    "size": 8641629
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.2/QuoteSystem_2026.12.09.2_delta_2026.12.06.41.zip",
+    "sha256": "ffab482095b9853da78e32c582f76908d78a329b3f003c4918d68d5b3b417551",
+    "base_version": "2026.12.06.41",
+    "size": 40699405
   },
   "delta_only": true
 }
