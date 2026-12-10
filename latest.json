@@ -1,13 +1,33 @@
 {
   "version": "2026.12.09.3",
   "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "f52bf43dbab8095faba115875f124a9be3432390a09503188f174c2ab9d33a4a",
-  "notes": "2026.12.09.3：修复冻结版 OCR 进程池异常并增加串行兜底；统一金额输入框双击/删除行为；导入后自动后台 AI 复核，增加预计剩余时间；未完成导入或复核时关闭会提示，写库阶段禁止退出。本次提供 2026.12.06.41 直升增量。",
+  "sha256": "8b49f5823a5d793cc1fa745f8a8736821e107bf1fdbb7635a50dd406a4850cc0",
+  "notes": "2026.12.09.3：修复冻结版 OCR 进程池异常并增加串行兜底；统一金额输入框双击/删除行为；导入后自动后台 AI 复核，增加预计剩余时间；未完成导入或复核时关闭会提示，写库阶段禁止退出。提供 2026.12.06.41、2026.12.09.1、2026.12.09.2 三种基线增量。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.06.41.zip",
-    "sha256": "f52bf43dbab8095faba115875f124a9be3432390a09503188f174c2ab9d33a4a",
-    "base_version": "2026.12.06.41",
-    "size": 40717272
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.09.2.zip",
+    "sha256": "8b49f5823a5d793cc1fa745f8a8736821e107bf1fdbb7635a50dd406a4850cc0",
+    "base_version": "2026.12.09.2",
+    "size": 8657549
   },
+  "deltas": [
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.06.41.zip",
+      "sha256": "f52bf43dbab8095faba115875f124a9be3432390a09503188f174c2ab9d33a4a",
+      "base_version": "2026.12.06.41",
+      "size": 40717272
+    },
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.09.1.zip",
+      "sha256": "138af9291ef3dd4d2623235b4570bb0c06ba8a53a3df5db2db4688bb7ae255c0",
+      "base_version": "2026.12.09.1",
+      "size": 8657549
+    },
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.09.2.zip",
+      "sha256": "8b49f5823a5d793cc1fa745f8a8736821e107bf1fdbb7635a50dd406a4850cc0",
+      "base_version": "2026.12.09.2",
+      "size": 8657549
+    }
+  ],
   "delta_only": true
 }
