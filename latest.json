@@ -1,32 +1,38 @@
 {
-  "version": "2026.12.09.3",
-  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/NO_FULL_PACKAGE_delta_only.zip",
-  "sha256": "8b49f5823a5d793cc1fa745f8a8736821e107bf1fdbb7635a50dd406a4850cc0",
-  "notes": "2026.12.09.3：修复冻结版 OCR 进程池异常并增加串行兜底；统一金额输入框双击/删除行为；导入后自动后台 AI 复核，增加预计剩余时间；未完成导入或复核时关闭会提示，写库阶段禁止退出。提供 2026.12.06.41、2026.12.09.1、2026.12.09.2 三种基线增量。",
+  "version": "2026.12.10",
+  "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.10/NO_FULL_PACKAGE_delta_only.zip",
+  "sha256": "782e0ae4017d2ff062587ab707109c164eee527290b1dfb173131031da4cecbf",
+  "notes": "2026.12.10：修复多客户端版本更新，同一条更新线路可同时兼容 2026.12.06.41、2026.12.09.1、2026.12.09.2、2026.12.09.3。客户端会自动选择与当前版本匹配的增量包；本次只发布增量包。",
   "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.09.2.zip",
-    "sha256": "8b49f5823a5d793cc1fa745f8a8736821e107bf1fdbb7635a50dd406a4850cc0",
+    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.10/QuoteSystem_2026.12.10_delta_2026.12.09.2.zip",
+    "sha256": "782e0ae4017d2ff062587ab707109c164eee527290b1dfb173131031da4cecbf",
     "base_version": "2026.12.09.2",
-    "size": 8657549
+    "size": 8657501
   },
   "deltas": [
     {
-      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.06.41.zip",
-      "sha256": "f52bf43dbab8095faba115875f124a9be3432390a09503188f174c2ab9d33a4a",
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.10/QuoteSystem_2026.12.10_delta_2026.12.06.41.zip",
+      "sha256": "a501e7cdd15a5cf963ffa4d16683dc3b0979ff5555bd4f56057f45425ff02b96",
       "base_version": "2026.12.06.41",
-      "size": 40717272
+      "size": 40717213
     },
     {
-      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.09.1.zip",
-      "sha256": "138af9291ef3dd4d2623235b4570bb0c06ba8a53a3df5db2db4688bb7ae255c0",
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.10/QuoteSystem_2026.12.10_delta_2026.12.09.1.zip",
+      "sha256": "df3d3acc84ccc1b3bcd9f0f368d216c291ccc8215abaa73228b4392b42cec395",
       "base_version": "2026.12.09.1",
-      "size": 8657549
+      "size": 8657500
     },
     {
-      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.09.3/QuoteSystem_2026.12.09.3_delta_2026.12.09.2.zip",
-      "sha256": "8b49f5823a5d793cc1fa745f8a8736821e107bf1fdbb7635a50dd406a4850cc0",
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.10/QuoteSystem_2026.12.10_delta_2026.12.09.2.zip",
+      "sha256": "782e0ae4017d2ff062587ab707109c164eee527290b1dfb173131031da4cecbf",
       "base_version": "2026.12.09.2",
-      "size": 8657549
+      "size": 8657501
+    },
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.10/QuoteSystem_2026.12.10_delta_2026.12.09.3.zip",
+      "sha256": "0ce5fe6d328c02a1211061279cf59034d227aab5c5a70420de93809e0714cb40",
+      "base_version": "2026.12.09.3",
+      "size": 8657501
     }
   ],
   "delta_only": true
