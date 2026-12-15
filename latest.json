@@ -3,11 +3,19 @@
   "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15.1/NO_FULL_PACKAGE_delta_only.zip",
   "sha256": "195e8f2365b69c68ea2b687fac6636cf1b337d323ed599d7e14798809938e3a4",
   "notes": "回车不再误触保存/清空/最小化；输入法组词判定纠正。",
-  "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15.1/QuoteSystem_2026.12.15.1_delta.zip",
-    "sha256": "195e8f2365b69c68ea2b687fac6636cf1b337d323ed599d7e14798809938e3a4",
-    "base_version": "2026.12.15",
-    "size": 10982162
-  },
+  "deltas": [
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15.1/QuoteSystem_2026.12.15.1_delta.zip",
+      "sha256": "195e8f2365b69c68ea2b687fac6636cf1b337d323ed599d7e14798809938e3a4",
+      "base_version": "2026.12.15",
+      "size": 10982162
+    },
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15.1/QuoteSystem_2026.12.15.1_delta_2026.12.10.zip",
+      "sha256": "9da74ed7d6fbf6bcd48ea473f3e670b784013ed71efca5f0f74701494dcacced",
+      "base_version": "2026.12.10",
+      "size": 22546136
+    }
+  ],
   "delta_only": true
 }
