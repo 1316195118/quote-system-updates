@@ -3,11 +3,19 @@
   "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15/NO_FULL_PACKAGE_delta_only.zip",
   "sha256": "eacd16f7cd27a885ea5e36db88e0c64cceddb0b9276ab6ceb2dc8c3ab991f201",
   "notes": "搜索改后台预热不再卡顿；报价工作台打开快一倍；商品库成本环比说明与待询价标识；打印预览显示真实缩放比例。",
-  "delta": {
-    "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15/QuoteSystem_2026.12.15_delta.zip",
-    "sha256": "eacd16f7cd27a885ea5e36db88e0c64cceddb0b9276ab6ceb2dc8c3ab991f201",
-    "base_version": "2026.12.14.1",
-    "size": 10980924
-  },
+  "deltas": [
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15/QuoteSystem_2026.12.15_delta.zip",
+      "sha256": "eacd16f7cd27a885ea5e36db88e0c64cceddb0b9276ab6ceb2dc8c3ab991f201",
+      "base_version": "2026.12.14.1",
+      "size": 10980924
+    },
+    {
+      "url": "https://github.com/1316195118/quote-system-updates/releases/download/v2026.12.15/QuoteSystem_2026.12.15_delta_2026.12.10.zip",
+      "sha256": "d2295b9491468e72e3764f110647a82e48b1e467174706327f18693df0e76c02",
+      "base_version": "2026.12.10",
+      "size": 22544900
+    }
+  ],
   "delta_only": true
 }
